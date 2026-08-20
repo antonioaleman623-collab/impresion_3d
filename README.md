@@ -524,84 +524,6 @@ Antes de imprimir es recomendable:
 
 ---
 
-# 🎨 Paleta visual
-
-Para mantener una presentación tecnológica y profesional:
-
-| Color               | Código    |
-| ------------------- | --------- |
-| 🔵 Azul tecnológico | `#1477D4` |
-| 🟠 Naranja          | `#F39C12` |
-| 🟣 Morado           | `#855CD6` |
-| 🟢 Verde            | `#27AE60` |
-| ⚫ Oscuro            | `#1E1E2F` |
-| ⚪ Blanco            | `#FFFFFF` |
-
----
-
-# 🎥 Animación para GitHub
-
-Una forma de mejorar significativamente el README es incluir un GIF mostrando el proceso.
-
-Por ejemplo:
-
-```html
-<div align="center">
-
-<img src="imagenes/impresion3d.gif" width="700">
-
-</div>
-```
-
-El GIF puede mostrar:
-
-```text
-Tinkercad
-    ↓
-Diseño del modelo
-    ↓
-Cura
-    ↓
-Laminado
-    ↓
-Impresora
-    ↓
-Objeto terminado
-```
-
----
-
-# 📸 Galería
-
-Puedes organizar imágenes del proyecto en una carpeta:
-
-```text
-imagenes/
-│
-├── tinkercad.png
-├── cura.png
-├── impresora3d.png
-├── pieza-final.png
-└── impresion3d.gif
-```
-
-Después puedes mostrarlas en GitHub:
-
-```html
-<div align="center">
-
-<img src="imagenes/tinkercad.png" width="45%">
-<img src="imagenes/cura.png" width="45%">
-
-<br>
-
-<img src="imagenes/impresora3d.png" width="45%">
-<img src="imagenes/pieza-final.png" width="45%">
-
-</div>
-```
-
----
 
 # 🧠 ¿Qué se aprende?
 
@@ -620,29 +542,7 @@ Trabajar con impresión 3D permite desarrollar conocimientos relacionados con:
 
 ---
 
-# 📂 Estructura recomendada del repositorio
 
-```text
-Impresion-3D/
-│
-├── README.md
-│
-├── modelos/
-│   ├── proyecto.stl
-│   └── proyecto.obj
-│
-├── gcode/
-│   └── proyecto.gcode
-│
-└── imagenes/
-    ├── tinkercad.png
-    ├── cura.png
-    ├── impresion.png
-    ├── pieza-final.png
-    └── impresion3d.gif
-```
-
----
 
 # ✅ Conclusión
 
